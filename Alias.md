@@ -5,8 +5,8 @@ Por exemplo, podemos usar o comando `clear-host `para limpar a tela, porém exis
 `get-command -commandtype alias`
 
 m bom exemplo de Alias é para listagem de diretórios e você pode usar qualquer um dos Alias abaixo:
-* LS – UNIX
-* DIR – MS-DOS
+* ls– UNIX
+* dir – MS-DOS
 * Get-ChildItem – PowerShell
 
 ## Criando um Alias
