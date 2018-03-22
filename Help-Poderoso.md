@@ -23,7 +23,7 @@ Depois basta fazer o uso do help que pode ser bem mais completo com os cmdlets a
 `Get-Help ForEach-Object -Online `
 
 **Exibir exemplos do comando**
-Get-Help ForEach-Object -Examples 
+`Get-Help ForEach-Object -Examples `
 
 **Exibir um help detalhado**
 `Get-Help ForEach-Object -Detailed` 
