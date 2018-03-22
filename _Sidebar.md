@@ -5,3 +5,5 @@
 * [O que é PowerShell](https://github.com/danieldonda/PowerShell/wiki/O-que-%C3%A9-PowerShell--%3F)
 * [Command-Lets](https://github.com/danieldonda/PowerShell/wiki/Command-Lets)
 * [Help Poderoso](https://github.com/danieldonda/PowerShell/wiki/Help-Poderoso)
+* [Funções](https://github.com/danieldonda/PowerShell/wiki/Fun%C3%A7%C3%B5es)
+* [Alias](https://github.com/danieldonda/PowerShell/wiki/Alias)
