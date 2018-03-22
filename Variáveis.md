@@ -31,7 +31,7 @@ Você pode também não usar o Write-Output e simplesmente colocar a variável n
 
 `"$variavel1, $variavel2`
 
-Existem variáveis especiais no PowerShell, como por exemplo o **$_** que contém um pipeline do objeto atual, é usado em blocos de script, filtros, e muito usado na declaração **Where** do cmdlet ** Where-Object** como visto anteriormente.
+Existem variáveis especiais no PowerShell, como por exemplo o **$_** que contém um pipeline do objeto atual, é usado em blocos de script, filtros, e muito usado na declaração **Where** do cmdlet **Where-Object** como visto anteriormente.
 
 ***
 
