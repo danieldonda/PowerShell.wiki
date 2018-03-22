@@ -7,3 +7,4 @@
 * [Help Poderoso](https://github.com/danieldonda/PowerShell/wiki/Help-Poderoso)
 * [Funções](https://github.com/danieldonda/PowerShell/wiki/Fun%C3%A7%C3%B5es)
 * [Alias](https://github.com/danieldonda/PowerShell/wiki/Alias)
+* [Controlando a exibição (saída) de informações](https://github.com/danieldonda/PowerShell/wiki/Controlando-a-exibi%C3%A7%C3%A3o-(sa%C3%ADda)-de-informa%C3%A7%C3%B5es)
