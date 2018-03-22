@@ -11,3 +11,7 @@
 * [Filtrando resultados na tela (Where Object)](https://github.com/danieldonda/PowerShell/wiki/Filtrando-resultados-na-tela-(Where-Object))
 * [Módulos](https://github.com/danieldonda/PowerShell/wiki/M%C3%B3dulos)
 * **[Scripts no Powershell](https://github.com/danieldonda/PowerShell/wiki/Scripts-no-PoweShell)**
+  * [Estrutura de um script](https://github.com/danieldonda/PowerShell/wiki/Estrutura-de-um-script)
+  * [WScript.Shell](https://github.com/danieldonda/PowerShell/wiki/WScript.Shell)
+
+
