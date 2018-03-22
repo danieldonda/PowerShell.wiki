@@ -10,7 +10,8 @@ A seguir uma pequena lista de dos Verbos mais comuns usados no PowerShell:
 
 | CMDLET (verbos) 	| Descrição                                                                                                                                                                                                                                             	|
 |-----------------	|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------	|
-| Add             	| Adiciona um recurso ou anexa um item em outro item.Adiciona um recurso ou anexa um item em outro item.Exemplo: Add-ComputerAssim como Adiciona um recurso ou anexa um item em outro item. Exemplo: Add-Computer Assim como tem o Add existe o Remove. 	|
+| Add             	| Adiciona um recurso ou anexa um item em outro item.Adiciona um recurso ou anexa um item em outro item.Exemplo: Add-Computer 
+Assim como tem o Add existe o Remove. 	|
 | Clear           	| Remove um recurso.Exemplo:  Clear-Content                                                                                                                                                                                                             	|
 | Close           	| Altera o estado de um recurso. Assim como existe Close existe o Open                                                                                                                                                                                  	|
 | Format          	| Formata (arruma) objetos ou saídas em determinados layouts                                                                                                                                                                                            	|
