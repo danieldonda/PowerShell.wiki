@@ -1,2 +1,1 @@
-| https://danieldonda.github.io/PowerShell |
-|:----------------------------------------:|
+https://danieldonda.github.io/PowerShell> 
