@@ -14,6 +14,14 @@ Geralmente após os comentários vem as declarações, pois devem estar no iníc
 
 Em seguida o corpo do script onde existem os comandos e funções
 
-PowerShell/helloworld.ps1 
+### PowerShell/helloworld.ps1
 
-https://github.com/danieldonda/PowerShell/blob/c7194bde2bbe65a6c54d554afc6496f15e0e39e8/helloworld.ps1#L1-L7
+`# Esse é um simples modelo de script com uma variável simples.`
+
+`#Declarações`
+
+`$variavel = "Hello World"`
+
+`#Inicio do script`
+
+`write-Output "Esse é o meu primeiro script e lá vai o famoso $variavel"`
