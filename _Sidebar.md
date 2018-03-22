@@ -15,3 +15,4 @@
   * [WScript.Shell](https://github.com/danieldonda/PowerShell/wiki/WScript.Shell)
   * [Variáveis](https://github.com/danieldonda/PowerShell/wiki/Vari%C3%A1veis)
   * [Declaração de variáveis](https://github.com/danieldonda/PowerShell/wiki/Declara%C3%A7%C3%A3o-de-vari%C3%A1veis)
+  * [Arrays](https://github.com/danieldonda/PowerShell/wiki/Arrays)
