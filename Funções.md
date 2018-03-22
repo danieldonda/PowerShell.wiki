@@ -4,7 +4,8 @@ Você executa uma função digitando seu nome exatamente da mesma forma que exec
 
 Um cmdlet é escrito em uma linguagem de programação .NET, normalmente C# é compilado , já uma função é escrita em **Powershell** (Ainda que você possa incluir códigos C#) e não é compilada. 
 
-## Para listar as funções utilize o comando
+** Para listar as funções utilize o comando**
 `get-command -commandtype function`
+
 
 _** Será adicionado aqui link para a criação de funções **_
