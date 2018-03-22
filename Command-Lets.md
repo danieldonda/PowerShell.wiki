@@ -23,4 +23,11 @@ A seguir uma pequena lista de dos Verbos mais comuns usados no PowerShell:
 
 Esses são apenas alguns dos mais usados cmdlets e que certamente você usará com mais frequência que os demais.
 Para ter uma lista completa dos cmdlets existentes use o comando:
-_get-command -commandtype cmdlet_
+
+`get-command -commandtype cmdlet`
+
+## Show-Command
+Na dúvida sobre como completar os parâmetros de determinado cmdlet, você pode carregar o painel de comandos mesmo no modo de linha de comando.O painel de comandos é uma janela gráfica muito similar ao painel de comandos do PowerShell ISE e permite a visualização dos parâmetros opcionais e obrigatórios dos cmdlets.
+Para isso você pode usar o cmdlet Show-Command.
+
+`Show-Command Get-Date`
