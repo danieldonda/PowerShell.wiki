@@ -1,6 +1,6 @@
 ## Menu
 
-[PowerShell Wiki](https://github.com/danieldonda/PowerShell/wiki)
-[Comece a usar o PS](https://github.com/danieldonda/PowerShell/wiki/Comece-a-usar-o-PowerShell)
-[O que é PowerShell](https://github.com/danieldonda/PowerShell/wiki/O-que-%C3%A9-PowerShell--%3F)
-[Command-Lets](https://github.com/danieldonda/PowerShell/wiki/Command-Lets)
+* [PowerShell Wiki](https://github.com/danieldonda/PowerShell/wiki)
+* [Comece a usar o PS](https://github.com/danieldonda/PowerShell/wiki/Comece-a-usar-o-PowerShell)
+* [O que é PowerShell](https://github.com/danieldonda/PowerShell/wiki/O-que-%C3%A9-PowerShell--%3F)
+* [Command-Lets](https://github.com/danieldonda/PowerShell/wiki/Command-Lets)
