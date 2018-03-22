@@ -9,3 +9,4 @@
 * [Alias](https://github.com/danieldonda/PowerShell/wiki/Alias)
 * [Controlando a exibição (saída) de informações](https://github.com/danieldonda/PowerShell/wiki/Controlando-a-exibi%C3%A7%C3%A3o-(sa%C3%ADda)-de-informa%C3%A7%C3%B5es)
 * [Filtrando resultados na tela (Where Object)](https://github.com/danieldonda/PowerShell/wiki/Filtrando-resultados-na-tela-(Where-Object))
+* [Módulos](https://github.com/danieldonda/PowerShell/wiki/M%C3%B3dulos)
