@@ -23,3 +23,4 @@
   * [FOR…FOREACHE…WHILE](https://github.com/danieldonda/PowerShell/wiki/FOR%E2%80%A6FOREACHE%E2%80%A6WHILE)
   * [Criando Funções](https://github.com/danieldonda/PowerShell/wiki/Criando-Fun%C3%A7%C3%B5es)
   * [Workflows](https://github.com/danieldonda/PowerShell/wiki/Workflows)
+* [Jobs e Scheduled Jobs](https://github.com/danieldonda/PowerShell/wiki/Jobs-e-Scheduled-Jobs)
