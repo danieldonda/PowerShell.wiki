@@ -1,4 +1,4 @@
-Você pode escrever workflows no PowerShell ou usar o XAML (Extensible Application Markup Language)
+Você pode escrever **workflow** no PowerShell ou usar o **XAML (Extensible Application Markup Language)**
 
 Um workflow funciona como se fosse um cmdlet do PowerShell, com a diferença de fazer o uso do Windows Workflow Foundation que habilita a criação de scripts de longa execução gerenciáveis. Usando um Workflow você pode Interromper, suspender, reiniciar, repedir e fazer execução paralela, o que o torna uma excelente ferramenta em ambientes de computação em nuvem, já que permite aos administradores automatizarem tarefas de execução diária e repetidas. Workflow suporta interrupções de maquinas e rede , como por exemplo a reinicialização de um servidor.
 
