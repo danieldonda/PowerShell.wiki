@@ -19,3 +19,5 @@
   * [Hash Table](https://github.com/danieldonda/PowerShell/wiki/Hash-Table)
   * [PSDefaulParametersValues](https://github.com/danieldonda/PowerShell/wiki/PSDefaulParametersValues)
   *[Operadores Condicionais e Lógicos](https://github.com/danieldonda/PowerShell/wiki/Operadores-Condicionais-e-L%C3%B3gicos)
+  * [IF...ELSE](https://github.com/danieldonda/PowerShell/wiki/IF...ELSE)
+  * [FOR…FOREACHE…WHILE](https://github.com/danieldonda/PowerShell/wiki/FOR%E2%80%A6FOREACHE%E2%80%A6WHILE)
