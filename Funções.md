@@ -7,5 +7,4 @@ Um cmdlet é escrito em uma linguagem de programação .NET, normalmente C# é c
 **Para listar as funções utilize o comando:**  
 `get-command -commandtype function`
 
-
-_** Será adicionado aqui link para a criação de funções **_
+[Como criar funções](https://github.com/danieldonda/PowerShell/wiki/Criando-Fun%C3%A7%C3%B5es)
