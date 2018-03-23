@@ -30,8 +30,7 @@ Após definirmos um modo de execução de scripts, vamos criar o nosso primeiro 
 ## Script (Hello World)
 Eu sempre uso o PowerShell ISE para criar scripts do PowerShell.
 
-`# Este é o meu primeiro Script do PowerShell`
-
+`# Este é o meu primeiro Script do PowerShell`  
 `Write-Output "Hello World"`
 
 Salve o arquivo com “Scrip01.ps1” por exemplo e execute com o comando ./script01.ps1 não se esqueça de definir o modo de execução com o cmdlets Set-ExecutionPolicy
