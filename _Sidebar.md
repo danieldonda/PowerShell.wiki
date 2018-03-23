@@ -18,3 +18,4 @@
   * [Arrays](https://github.com/danieldonda/PowerShell/wiki/Arrays)
   * [Hash Table](https://github.com/danieldonda/PowerShell/wiki/Hash-Table)
   * [PSDefaulParametersValues](https://github.com/danieldonda/PowerShell/wiki/PSDefaulParametersValues)
+  *[Operadores Condicionais e Lógicos](https://github.com/danieldonda/PowerShell/wiki/Operadores-Condicionais-e-L%C3%B3gicos)
