@@ -8,7 +8,7 @@ O PowerShell é hoje parte integrante dos sistemas operacionais da Microsoft e u
 
 > Espero que mais pessoas possam contribuir para esse wiki e também com scripts agora na plataforma do GitHub !
 
-O e-book do PowerShell em seus primeiros dias já é um enorme sucesso. Recebi muitos emails de agradecimento tanto do Brasil como de fora. Alias, fiquei muito surpreso com o contato de Shay Levy, Windows PowerShell MVP e um dos fundadores do site PowerShellMagazine.com de onde usamos diversos exemplos e inclusive a imagem da capa, que é de um dos muitos
+O e-book do PowerShell em seus primeiros dias já foi um enorme sucesso com milhares de download. Recebi muitos emails de agradecimento tanto do Brasil como de fora. Alias, fiquei muito surpreso com o contato de Shay Levy, Windows PowerShell MVP e um dos fundadores do site PowerShellMagazine.com de onde usamos diversos exemplos e inclusive a imagem da capa, que é de um dos muitos
 papeis de parede que você encontra em http://www.powershellmagazine.com/2011/09/23/powershell-wallpapers/
 
 
