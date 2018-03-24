@@ -31,3 +31,4 @@
   * [PowerShell WEB Access (PSWA)](https://github.com/danieldonda/PowerShell/wiki/PowerShell-WEB-Access-(PSWA))
 * [Gerenciando Servidores](https://github.com/danieldonda/PowerShell/wiki/Gerenciando-Servidores)
 * [Gerenciando TCP IP](https://github.com/danieldonda/PowerShell/wiki/Gerenciando-TCP-IP)
+* [Gerenciando o Hyper V](https://github.com/danieldonda/PowerShell/wiki/Gerenciando-o-Hyper-V)
