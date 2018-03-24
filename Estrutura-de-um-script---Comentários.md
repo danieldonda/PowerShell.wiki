@@ -8,6 +8,13 @@ Os comentários são iniciando com o símbolo # e quando você usa o PowerShell 
 
 `# Isso é um comentário importante sobre o scripts.`
 
+É muito fácil comentar múltiplas linhas usando o <# #> :
+
+`<# Aqui inicia um texto enorme....`  
+`...`  
+`...`  
+`... e acaba depois de muitas linhas  #>_`  
+
 Geralmente após os comentários vem as declarações, pois devem estar no início do script.
 
 `$variavel = "Valor qualquer que ficará armazenado na variável"`
