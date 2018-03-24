@@ -49,4 +49,12 @@ Para remover:
 `Disable-NetAdapter -name Ethernet`  
 `Enable-NetAdapter -name Ethernet`  
 
+# NIC Teaming
+NIC Teaming é um recurso implementado no do Windows Server 2012 que pode ser usado para separar o tráfego que utiliza VLANs e com 2 até 32 placas de rede você pode fazer um balanceamento de rede e failover . Você pode listar os cmdlets para gerenciar NIC Teaming com o comando:
+
+`Get-Command *NetLBFO*`  
+
+## Criando um NIC Team
+`New-NetLbfoTeam -Name NICTeam1 -TeamMembers Ethernet1, Ethernet2`  
+
 
