@@ -25,4 +25,6 @@
   * [Workflows](https://github.com/danieldonda/PowerShell/wiki/Workflows)
   * [Write Progress](https://github.com/danieldonda/PowerShell/wiki/Write-Progress)
 * [Jobs e Scheduled Jobs](https://github.com/danieldonda/PowerShell/wiki/Jobs-e-Scheduled-Jobs)
-* [Executando o PowerShell remotamente](https://github.com/danieldonda/PowerShell/wiki/Executando-o-PowerShell-remotamente)
+* **[Executando o PowerShell remotamente](https://github.com/danieldonda/PowerShell/wiki/Executando-o-PowerShell-remotamente)**
+  * Habilitando gerenciamento Remoto](https://github.com/danieldonda/PowerShell/wiki/Habilitando-gerenciamento-Remoto)
+  * [Sessão Remota](https://github.com/danieldonda/PowerShell/wiki/Sess%C3%A3o-Remota)
