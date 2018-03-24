@@ -28,3 +28,4 @@
 * **[Executando o PowerShell remotamente](https://github.com/danieldonda/PowerShell/wiki/Executando-o-PowerShell-remotamente)**
   * [Habilitando gerenciamento Remoto](https://github.com/danieldonda/PowerShell/wiki/Habilitando-gerenciamento-Remoto)
   * [Sessão Remota](https://github.com/danieldonda/PowerShell/wiki/Sess%C3%A3o-Remota)
+  * [PowerShell WEB Access (PSWA)](https://github.com/danieldonda/PowerShell/wiki/PowerShell-WEB-Access-(PSWA))
